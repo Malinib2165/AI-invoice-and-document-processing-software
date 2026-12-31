@@ -126,6 +126,3 @@ If I were to scale this for a production environment, I would add:
 - **Actual Webhooks**: Implementing real Slack/Microsoft Teams notifications instead of simulated logs.
 - **Dockerization**: A `Dockerfile` and `docker-compose.yml` for seamless deployment.
 
----
-
-*Developed by Omprakash as part of an interview assignment.*
